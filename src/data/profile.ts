@@ -1,3 +1,5 @@
+import resumeAsset from "@/assets/resume.pdf.asset.json";
+
 /**
  * Single source of truth for portfolio content.
  * Any value set to `null` renders as a visible placeholder on the site
@@ -10,15 +12,15 @@ export const profile = {
   role: "Azure Data Engineer",
   headline: "Building Scalable Data Pipelines with Microsoft Azure.",
   /** e.g. "amzad@example.com" */
-  email: null as string | null,
+  email: "aamzadkhan72@gmail.com" as string | null,
   /** e.g. "Hyderabad, India" */
   location: null as string | null,
   /** e.g. "https://github.com/your-handle" */
   githubUrl: null as string | null,
   /** e.g. "https://www.linkedin.com/in/your-handle" */
-  linkedinUrl: null as string | null,
+  linkedinUrl: "https://www.linkedin.com/in/amzad-khan-patan" as string | null,
   /** Put the PDF in /public and set e.g. "/Amzad-Khan-Resume.pdf" */
-  resumeUrl: null as string | null,
+  resumeUrl: resumeAsset.url as string | null,
 };
 
 export const about = {
@@ -104,7 +106,9 @@ export type Education = {
 };
 
 export const education: Education[] = [
-  { degree: null, institution: null, period: null, details: null },
+  { degree: "Master of Computer Applications (MCA)", institution: "Annamacharya PG College of Computer Studies", period: "2024 – 2026", details: null },
+  { degree: "Bachelor of Science (Computer Science)", institution: "Sri Vaisnavi Degree College", period: "2021 – 2024", details: null },
+  { degree: "Higher Secondary Education (MPC)", institution: "AP Model Junior College", period: "2019 – 2021", details: null },
 ];
 
 export type Certification = {
