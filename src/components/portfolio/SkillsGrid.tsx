@@ -7,7 +7,7 @@ export function SkillsGrid() {
   return (
     <div className="grid gap-4" aria-label="Skills">
       {skillGroups.map((group, i) => {
-        const Icon = icons[i % icons.length];
+        const Icon = icons[i % icons.length] ?? Layers;
         return (
           <div
             key={group.title}

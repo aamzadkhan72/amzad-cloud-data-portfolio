@@ -58,7 +58,7 @@ function CodeCard() {
 }
 
 function Index() {
-  const featured = projects[0];
+  const featured = projects[0]!;
 
   return (
     <>
