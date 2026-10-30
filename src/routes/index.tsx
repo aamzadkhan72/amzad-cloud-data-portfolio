@@ -66,8 +66,8 @@ function Index() {
       <section className="relative overflow-hidden">
         <div aria-hidden="true" className="hero-aura pointer-events-none absolute inset-0" />
         <div aria-hidden="true" className="bg-grid pointer-events-none absolute inset-0" />
-        <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-14 md:px-8 md:pt-24 lg:grid-cols-[1.15fr_1fr] lg:pb-28">
-          <div className="animate-in fade-in slide-in-from-bottom-6 duration-700">
+        <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 pb-20 pt-14 md:px-8 md:pt-24 lg:grid-cols-[1.3fr_1fr] lg:gap-10 lg:pb-28">
+          <div className="min-w-0 animate-in fade-in slide-in-from-bottom-6 duration-700">
             <p className="inline-flex items-center gap-2 rounded-full border border-border bg-surface/60 px-3 py-1.5 font-mono text-xs text-muted-foreground">
               <span className="animate-glow-pulse size-1.5 rounded-full bg-primary-glow" />
               {profile.role} · Open to opportunities
@@ -97,7 +97,7 @@ function Index() {
             </p>
           </div>
 
-          <div className="animate-in fade-in slide-in-from-bottom-10 duration-1000">
+          <div className="min-w-0 animate-in fade-in slide-in-from-bottom-10 duration-1000">
             <CodeCard />
           </div>
         </div>
