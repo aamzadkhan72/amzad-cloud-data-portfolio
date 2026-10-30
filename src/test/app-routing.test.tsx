@@ -25,7 +25,7 @@ describe("Unconfirmed details stay as placeholders", () => {
     expect(certifications.every((c) => c.name === null && c.issuer === null)).toBe(true);
   });
   it("uses education from the resume", () => {
-    expect(education[0].degree).toBe("Master of Computer Applications (MCA)");
+    expect(education[0]?.degree).toBe("Master of Computer Applications (MCA)");
   });
   it("has no invented contact links", () => {
     expect(profile.githubUrl).toBeNull();
