@@ -24,15 +24,12 @@ describe("Unconfirmed details stay as placeholders", () => {
   it("has no invented certifications", () => {
     expect(certifications.every((c) => c.name === null && c.issuer === null)).toBe(true);
   });
-  it("has no invented education", () => {
-    expect(education.every((e) => e.degree === null && e.institution === null)).toBe(true);
+  it("uses education from the resume", () => {
+    expect(education[0]?.degree).toBe("Master of Computer Applications (MCA)");
   });
   it("has no invented contact links", () => {
-    expect([profile.email, profile.githubUrl, profile.linkedinUrl, profile.resumeUrl]).toEqual([
-      null,
-      null,
-      null,
-      null,
-    ]);
+    expect(profile.githubUrl).toBeNull();
+    expect(profile.email).toBe("aamzadkhan72@gmail.com");
+    expect(profile.resumeUrl).toMatch(/\.pdf$/);
   });
 });
