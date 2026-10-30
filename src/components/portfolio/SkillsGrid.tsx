@@ -3,9 +3,9 @@ import { skillGroups } from "@/data/profile";
 
 const icons = [Cloud, Code2, Layers];
 
-export function SkillsGrid() {
+export function SkillsGrid({ wide = false }: { wide?: boolean }) {
   return (
-    <div className="grid gap-4" aria-label="Skills">
+    <div className={wide ? "grid gap-4 md:grid-cols-3" : "grid gap-4"} aria-label="Skills">
       {skillGroups.map((group, i) => {
         const Icon = icons[i % icons.length] ?? Layers;
         return (

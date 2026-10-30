@@ -64,7 +64,7 @@ function AboutPage() {
             <SectionHeading eyebrow="skills" title="Technical skills" />
           </Reveal>
           <Reveal className="mt-10" delay={100}>
-            <SkillsGrid />
+            <SkillsGrid wide />
           </Reveal>
         </div>
       </section>
